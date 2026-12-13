@@ -3,42 +3,50 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>My SCST1133 E-Portfolio</title>
+  <title>namjee | SCST1133 E-Portfolio</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
   <header>
-    <h1>namjee</h1>
-    <p>SCST1133 Data Engineering Ecosystem</p>
-    <nav>
-      <a href="#about">About</a>
-      <a href="#work">Selected Work</a>
-      <a href="#reflection">Reflection</a>
-    </nav>
+    <div class="container header-content">
+      <h1>E portfolio</h1>
+      <p class="subtitle">SCST1133 Data Engineering Ecosystem</p>
+      <nav aria-label="Main Navigation">
+        <a href="#about">About</a>
+        <a href="#work">Selected Work</a>
+        <a href="#reflection">Reflection</a>
+      </nav>
+    </div>
   </header>
 
-  <main>
-    <section id="about">
+  <main class="container">
+    <section id="about" class="card">
       <h2>Professional Profile</h2>
-      <p>Write a short professional introduction here.</p>
+      <p>Write a short professional introduction here highlighting your background in data engineering, analytical problem-solving, and system design.</p>
     </section>
 
-    <section id="work">
+    <section id="work" class="card">
       <h2>Selected Work</h2>
-      <article>
+      <article class="project">
         <h3>Design Thinking and Figma</h3>
-        <img src="images/project-screenshot.png"
-             alt="Screenshot of my Figma prototype">
-        <p>Explain the artifact and your contribution.</p>
+        <div class="image-wrapper">
+          <img src="images/project-screenshot.png"
+               alt="Screenshot of my Figma prototype">
+        </div>
+        <p>Explain the artifact, the user problem addressed, and your specific contribution to the prototype.</p>
       </article>
     </section>
 
-    <section id="reflection">
+    <section id="reflection" class="card">
       <h2>Course Reflection</h2>
-      <p>Explain what you learned and what you would improve.</p>
+      <p>Explain what you learned throughout SCST1133, key takeaways on the data engineering ecosystem, and what you would improve in future iterations.</p>
     </section>
   </main>
 
-  <footer><p>© 2026 Your Name</p></footer>
+  <footer>
+    <div class="container">
+      <p>© 2026 namjee</p>
+    </div>
+  </footer>
 </body>
 </html>
