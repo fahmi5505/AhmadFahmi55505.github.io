@@ -36,7 +36,7 @@ body {
 /* Layout Container */
 .container {
   width: 100%;
-  max-width: 860px;
+  max-width: 1100px;
   margin: 0 auto;
   padding: 0 1.5rem;
 }
@@ -46,46 +46,98 @@ header {
   background-color: var(--header-bg);
   background-image:
     linear-gradient(rgba(15, 23, 42, 0.35), rgba(15, 23, 42, 0.35)),
-    url("images/header-bg.jpg");
+    url("image/header-bg.jpg");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
   color: var(--header-text);
-  padding: 3rem 0 2rem;
+  padding: 2.5rem 0;
   margin-bottom: 2.5rem;
 }
 
+/* 3-Part Header Row: Photo | Title | Logos */
+.header-layout {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+}
+
+/* Left: Profile Photo */
+.header-photo img {
+  width: 140px;
+  height: 140px;
+  object-fit: cover;
+  border-radius: 12px;
+  border: 3px solid rgba(255, 255, 255, 0.8);
+  display: block;
+}
+
+/* Center: Bigger Title & Nav */
+.header-content {
+  flex: 1;
+}
+
 .header-content h1 {
-  font-size: 2.25rem;
-  font-weight: 700;
+  font-size: 3.1rem;
+  font-weight: 800;
   letter-spacing: -0.02em;
+  line-height: 1.15;
 }
 
 .subtitle {
-  color: #94a3b8;
-  font-size: 1.05rem;
-  margin-top: 0.25rem;
-  margin-bottom: 1.5rem;
+  color: #e2e8f0;
+  font-size: 1.15rem;
+  margin-top: 0.35rem;
+  margin-bottom: 1.25rem;
 }
 
 nav {
   display: flex;
   gap: 1.5rem;
-  border-top: 1px solid #1e293b;
-  padding-top: 1rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.25);
+  padding-top: 0.85rem;
 }
 
 nav a {
   color: var(--header-text);
   text-decoration: none;
   font-weight: 500;
-  font-size: 0.95rem;
+  font-size: 1rem;
   transition: color 0.2s ease;
 }
 
 nav a:hover,
 nav a:focus {
   color: #60a5fa;
+}
+
+/* Right: 5 Logos Layout */
+.header-logos {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+}
+
+.logo-col {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.header-logos img {
+  width: 56px;
+  height: 56px;
+  object-fit: contain;
+  background-color: rgba(255, 255, 255, 0.12);
+  padding: 6px;
+  border-radius: 10px;
+  display: block;
+}
+
+.logo-single img {
+  width: 68px;
+  height: 68px;
 }
 
 /* Main Content & Cards */
@@ -150,31 +202,18 @@ footer {
   font-size: 0.9rem;
 }
 
-/* Responsive Adjustments */
-@media (max-width: 600px) {
-  header {
-    padding: 2rem 0 1.5rem;
+/* Responsive Adjustments for Mobile/Tablet */
+@media (max-width: 850px) {
+  .header-layout {
+    flex-direction: column;
+    text-align: center;
   }
 
   .header-content h1 {
-    font-size: 1.75rem;
+    font-size: 2.25rem;
   }
 
-  .card {
-    padding: 1.5rem;
+  nav {
+    justify-content: center;
   }
-}
-
-.testbtn {
-  background-color: #04AA6D;
-  color: white;
-  font-size: 15px;
-  padding: 12px;
-  border: none;
-  border-radius: 5px;
-  cursor: pointer;
-}
-
-.testbtn:hover {
-  background-color: #059862;
 }
