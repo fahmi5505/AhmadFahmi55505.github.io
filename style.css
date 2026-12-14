@@ -112,7 +112,7 @@ nav a:focus {
   color: #60a5fa;
 }
 
-/* Right: 5 Logos Layout */
+/* Right: 5 Logos Layout (Backgroundless) */
 .header-logos {
   display: flex;
   align-items: center;
@@ -126,18 +126,17 @@ nav a:focus {
 }
 
 .header-logos img {
-  width: 56px;
-  height: 56px;
+  width: 60px;
+  height: 60px;
   object-fit: contain;
-  background-color: rgba(255, 255, 255, 0.12);
-  padding: 6px;
-  border-radius: 10px;
+  border-radius: 0;
+  filter: drop-shadow(0 0 4px rgba(255, 255, 255, 0.45));
   display: block;
 }
 
 .logo-single img {
-  width: 68px;
-  height: 68px;
+  width: 72px;
+  height: 72px;
 }
 
 /* Main Content & Cards */
