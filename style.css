@@ -129,8 +129,12 @@ nav a:focus {
   width: 60px;
   height: 60px;
   object-fit: contain;
+  background: transparent;
+  border: none;
   border-radius: 0;
-  filter: drop-shadow(0 0 4px rgba(255, 255, 255, 0.45));
+  padding: 0;
+  box-shadow: none;
+  filter: none;
   display: block;
 }
 
